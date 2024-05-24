@@ -1,3 +1,6 @@
+
+FOTO GRAFICA DE COMO FUNCIONA FIGMA
+
 # 1. Arquitectura
 
 ## 1.1 Microservicios.
