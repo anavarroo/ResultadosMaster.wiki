@@ -7,7 +7,7 @@ Entrando en una breve explicación mas técnica, el BackEnd esta realizado usand
 
 # 2. Justificación.
 
-¿Por que he realizado este proyecto?
+**¿Por que he realizado este proyecto?**
 
 Pienso que un TFG debe tener una parte creativa pero también resolutiva. Con esto quiero decir que, debes crear algo en gran parte desde 0 por ti y que a la misma vez resuelva la inexistencia de algo que en tu día a día crees que seria útil. 
 
@@ -16,7 +16,7 @@ En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga
 
 # 3. Objetivos.
 
-Los objetivos principales durante el desarrollo de mi proyecto han sido los siguientes: 
+**Los objetivos principales durante el desarrollo de mi proyecto han sido los siguientes: **
 
 - Plasmar totalmente mi idea en el proyecto. Poder personalizarlo a mi gusto.
 - Abarcar un rango de tecnologías amplio, para a la misma vez de irlo desarrollando ir aprendiendo. 
