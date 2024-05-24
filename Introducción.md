@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center";font-size: 1.5em;">
         <p><strong>Escuela Profesional Santa Joaquina de Vedruna</strong></p>
         <p>Grado en Desarrollo de Aplicaciones Multiplataforma</p>
         <p>Trabajo Fin de Grado</p>
