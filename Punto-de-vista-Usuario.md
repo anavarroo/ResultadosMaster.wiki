@@ -1,13 +1,13 @@
 # 1. Guía de instalación del entorno para un despliegue Local.
    
-## - Configuración por defecto. 
+## 1.1 Configuración por defecto. 
 
 1. Escribe en la terminal el comando `git clone https://github.com/anavarroo/ResultadosMaster.git`
 2. Comprueba que tienes todas las versiones correctas de [Entorno](https://github.com/anavarroo/GestionGenericaP/wiki/Punto-de-vista-Tecnico#--requisitos-del-sistema)
 3. Escribe en la terminal el comando `mvn clean verify -DskipTest` para entrar en cada carpeta y construit la aplicación.
 4. Despues ejecuta `mvn spring-boot:run` para entrar en cada carpeta y iniciar la aplicación.
 
-## - Usando Docker Compose.
+## 1.2 Usando Docker Compose.
 
 1. Escribe en la terminal el comando `git clone https://github.com/anavarroo/ResultadosMaster.git`
 2. Escribe en la terminal el comando `mvn clean package -DskipTest` para limpiar la aplicación.
