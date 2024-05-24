@@ -125,7 +125,7 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
 ### - Register-Service.
 ### - Resultados-Service
 
-## 1.4 Bases de Datos
+## 1.2 Bases de Datos
 ### - Modelos
 ### - Web Scraping
 
@@ -163,13 +163,13 @@ Para asegurar la seguridad de la aplicación, implementamos Spring Security con 
     - Tipo: `Key`
     - Descripción: Clave de firma.
 
-
 ## 1.4 Testing.
 
 Para tener un código que cubra todos los casos de uso posibles, desarrollamos test unitarios con las librerías que nos proporciona JUNIT. Creamos test en los servicios funcionales, como son principalmente Ranking-Service, Register-Service y Resultados-Service. 
 
+## 1.5 GitFlow.
 
-## 1.5 Requisitos del sistema.
+## 1.6 Requisitos del sistema.
 
 - **Java:** Se requiere Java 17 o superior.
 - **Maven:** Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
