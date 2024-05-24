@@ -31,7 +31,7 @@ Para enfocarlo de una manera mas laboral, desde un principio he tenido la mental
 
 # 5. Conclusión.
 
-Era la primera vez en mi vida que me enfrentaba a un proyecto de esta magnitud. Desde un principio sabia que llevando una buena organización seria capaz de realizarlo y tras muchas horas de aprendizaje y trabajo duro he podido sacarlo adelante además de plasmar todo lo aprendido durante mi etapa cursando estos estudios. 
+Era la primera vez que me enfrentaba a un proyecto de esta magnitud. Desde un principio sabia que llevando una buena organización seria capaz de realizarlo y tras muchas horas de aprendizaje y trabajo duro he podido sacarlo adelante además de plasmar todo lo aprendido durante mi etapa cursando estos estudios. 
 
 Soy consciente de todas las posibles mejoras del proyecto por lo que en el futuro lo seguiré mejorando. Con este proyecto me ha quedado claro que con disciplina, organización y esfuerzo todo lo que te propongas es posible. Como dicen muchos "Todo lo que puedas imaginar, lo puedes programar".
 
