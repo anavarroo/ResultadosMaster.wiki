@@ -50,5 +50,5 @@ Por ultimo y no menos importante, gracias a todos mis compañeros. Sin ellos, es
 Para un contacto conmigo no dudes en escribirme en cualquiera de las siguientes plataformas: 
 
 Correo: navarrovegaalberto@gmail.com
-LinkedIn: (Mi perfil)[https://www.linkedin.com/in/alberto-navarro-vega-b52916266/]
+LinkedIn: [Mi perfil](https://www.linkedin.com/in/alberto-navarro-vega-b52916266/)
 
