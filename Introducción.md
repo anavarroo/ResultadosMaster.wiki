@@ -25,7 +25,9 @@ En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga
 
 # 4. Motivación. 
 
-Mi motivación ha sido poder crear algo funcional hecho totalmente desde mi ingenio, mezclando dos ramas de mi vida como son el desarrollo de software y el pádel. 
+Mi motivación ha sido poder crear algo funcional hecho totalmente desde mi ingenio, mezclando dos ramas importantes de mi vida como son el desarrollo de software y el pádel. 
+
+Para enfocarlo de una manera mas laboral, desde un principio he tenido la mentalidad que este proyecto me lo ha encargado un cliente final.
 
 # 5. Conclusión.
 # 6. Contribuciones, agradecimientos, referencias.
