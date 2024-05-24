@@ -27,7 +27,7 @@ En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga
 
 Mi motivación ha sido poder crear algo funcional hecho totalmente desde mi ingenio, mezclando dos ramas importantes de mi vida como son el desarrollo de software y el pádel. 
 
-Para enfocarlo de una manera mas laboral, desde un principio he tenido la mentalidad que este proyecto me lo ha encargado un cliente final.
+Para enfocarlo de una manera mas laboral, desde un principio he tenido la mentalidad que este proyecto me lo ha encargado un cliente final. Esto ha hecho poder tomármelo de una manera mas seria y pienso que me ha ayudado notablemente.
 
 # 5. Conclusión.
 
