@@ -78,8 +78,6 @@ En el archivo de configuración `application.properties`, se especifican las con
 
 Estas configuraciones definen el comportamiento y la funcionalidad del servidor de descubrimiento Eureka.
 
-### - Register-Service.
-
 ### **- Servicio de Ranking de Jugadores**
 - **Artefacto:** ranking-service
 - **Descripción:** Servicio para gestionar el ranking de jugadores, proporcionando endpoints para obtener todos los jugadores y filtrarlos por género.
@@ -121,22 +119,113 @@ Se configura el registro en un servidor Eureka para el descubrimiento de servici
 
 Este servicio proporciona una API REST para gestionar jugadores en un sistema de ranking, facilitando operaciones como la obtención de todos los jugadores y el filtrado por género.
 
-
-
+### - Register-Service.
 ### - Resultados-Service
-### - Ranking-Service.
+
 ## 1.4 Bases de Datos
 ### - Modelos
 ### - Web Scraping
+
+
 ## 1.3 Spring Security.
+
+Para asegurar la seguridad de la aplicación, implementamos Spring Security con JWT. Este apartado consta con métodos como: 
+
+**Generar Token JWT**
+
+- **Descripción:** Genera un token JWT para el usuario proporcionado.
+- **Método:** `getToken`
+- **Parámetros:**
+    - `user` - Detalles del usuario.
+- **Respuesta:**
+    - Tipo: `String`
+    - Descripción: Token JWT generado.
+
+**Verificar Validez del Token**
+
+- **Descripción:** Verifica si un token JWT es válido para los detalles del usuario proporcionados.
+- **Método:** `isTokenValid`
+- **Parámetros:**
+    - `token` - Token JWT a verificar.
+    - `userDetails` - Detalles del usuario.
+- **Respuesta:**
+    - Tipo: `boolean`
+    - Descripción: `true` si el token es válido, `false` en caso contrario.
+
+**Obtener Clave de Firma**
+
+- **Descripción:** Obtiene la clave utilizada para firmar los tokens JWT.
+- **Método:** `getKey`
+- **Respuesta:**
+    - Tipo: `Key`
+    - Descripción: Clave de firma.
+
+
 ## 1.4 Testing.
+
+Para tener un código que cubra todos los casos de uso posibles, desarrollamos test unitarios con las librerías que nos proporciona JUNIT. Creamos test en los servicios funcionales, como son principalmente Ranking-Service, Register-Service y Resultados-Service. 
+
+
 ## 1.5 Requisitos del sistema.
 
+- **Java:** Se requiere Java 17 o superior.
+- **Maven:** Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
+- **MySQL:** Se necesita un servidor de base de datos MySQL para el almacenamiento de datos.
+
+
 # 2. Dockerizacion.
+
 - Docker Compose
+[Ver archivo docker-compose.yml](https://github.com/anavarroo/ResultadosMaster/blob/main/docker-compose.yml)
+- `version`: '3.3'. Este indica la versión de Docker Compose que se utilizará para interpretar el archivo. En este caso, se está utilizando la versión 3.3 de Docker Compose.
+- `services`:
+  Aquí comienza la sección donde se definen los servicios que se ejecutarán como contenedores Docker.
+- `register-service`:
+  Contenedor del servicio de registro y login de la aplicación.
+- `ranking-service`:
+  Contenedor del servicio de ranking de la aplicación.
+- `resultados-service`:
+  Contenedor del servicio de ranking de la aplicación.
+- `api-gateway`:
+  Contenedor del servico de la api-gateway para redirigor a los otros servicios.
+- `discovery-server`:
+  Contenedor del servicio de eureka para balancear la carga de los servicios.
+- `networks`:
+  Red específica definida para los contenedores.
 
 # 3. Automatización. 
 ## 3.1 Github Actions. 
+### - Creación del workflow. 
+[Mi workflow](https://github.com/anavarroo/ResultadosMaster/blob/main/.github/workflows/main.yml)
+
+- Crea en la raíz del proyecto una carpeta `.github` y dentro una carpeta `workflows`.
+- Dentro de esta carpeta podrás definir los workflows que necesites. Puedes definir tantos como funciones quieras automatizar. La extensión de este archivo es `.yml`.
+
+### - Ajuste en GitHub
+
+- Podrás ver tu workflow ejecutarse en la pestaña de `Actions` que hay en tu repositorio de GitHub.
+- Para definir usuarios y contraseñas, dirígete a la pestaña `Settings` del repositorio. Dentro de esta, abre `Secrets and Variables` y pulsa en `Actions`. Ahí podrás definir tus usuarios y contraseñas para no hardcodearlos en el código.
+
+### - Explicación del archivo workflow
+
+El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es donde defines las acciones que deseas automatizar en tu repositorio. Aquí hay una explicación de los elementos clave que puedes incluir en este archivo:
+
+- **Nombre del archivo:** Normalmente se encuentra en la ruta `.github/workflows` en tu repositorio y tiene una extensión `.yml`.
+  
+- **Eventos de activación:** Puedes especificar cuándo quieres que se active el workflow, como un push a una rama específica, la creación de una nueva versión, etc.
+
+- **Jobs:** Un workflow puede contener uno o más "jobs", que son unidades de trabajo independientes. Cada job se ejecuta en un entorno separado y puede contener una serie de pasos para realizar tareas específicas.
+
+- **Pasos (steps):** Cada job está compuesto por una serie de pasos, que son las acciones individuales que se realizan durante la ejecución del job. Estos pasos pueden incluir la compilación del código, la ejecución de pruebas, el despliegue de la aplicación, entre otros.
+
+- **Acciones (actions):** Puedes utilizar acciones predefinidas de GitHub o acciones personalizadas para realizar tareas específicas en tus pasos. Estas acciones son unidades reutilizables de código que se pueden utilizar en tus workflows.
+
+- **Variables de entorno y secretos:** Puedes definir variables de entorno y secretos que se pueden utilizar en tu workflow para almacenar información sensible, como contraseñas o tokens de acceso.
+
+- **Flujo de ejecución:** Cuando se activa un evento que desencadena el workflow, GitHub Actions ejecuta los jobs y pasos definidos en el archivo de workflow de acuerdo con las especificaciones que has proporcionado.
+
+- **Registro de ejecución:** Después de que se complete la ejecución del workflow, puedes revisar el registro de ejecución para ver el resultado de cada paso y diagnosticar cualquier problema que pueda haber ocurrido.
+
 ## 3.2 Azure Functions.
 
 # 4. Despliegue en Azure.
