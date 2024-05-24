@@ -230,7 +230,34 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 
 # 4. Despliegue en Azure.
 ## 4.1 Recursos.
+
+### - Configuración de recursos
+
+ - **Servidor MySql:** entra en `redes` y activa `Reglas del fireware` y modifícalas según tus preferencias, introduce almenos la ip de la maquina virtual.
+ - **Maquina Virtual:** En `Redes/Configuración de red` crea `ACL del puerto/Regla de puerto de entrada` y añade reglas por cada puerto que vas a usar en tu proyecto.
+ - **Cluster:** Pulsa `Conectar` y sigue los pasos que pone en el menú que se desplegará con los comandos necesarios.
+- **Azure Functions:** 
+
 ## 4.2 Kubernetes.
+
+1. Creo una carpeta `manifest` en la raíz del proyecto dentro de la maquina virtual.
+2. Dentro de ella creo dos archivos:
+ - microdeployment.yaml: este archivo servirá para desplegar tus servicios. Aquí tienes un ejemplo, [microdeployment.yaml](https://github.com/anavarroo/ResultadosMaster/blob/main/microdeployment.yaml).
+ - microservice.yaml: este archivo servirá para hacer públicos tus servicios y que se pueda acceder a ellos. Aquí tienes un ejemplo, [microservice.yaml](https://github.com/anavarroo/ResultadosMaster/blob/main/microservices.yaml).
+3. Entra en el Putty y realiza los siguientes comandos:
+ - `kubectl create ns (nombre del espacio)`: para crear un namespace
+ - `kubectl apply -f microdeployment.yaml -n (nombre del espacio)`: para levantar los despliegues
+ - `kubectl apply -f microservice.yaml -n (nombre del espacio)`: para levantar el servicio que hace publico los despliegues
+
+ **Otros comandos utiles:**
+ - `kubectl get namespace`: para ver los namespace disponibles
+ - `kubectl get deployments -n (nombre del espacio)`: para mostrar los despliegues
+ - `kubectl get services -n (nombre del espacio)`: para mostrar los servicios
+ - `kubectl delete deployment -n (nombre del espacio)`: para eliminar el despliegue
+ - `kubectl delete service -n (nombre del espacio)`: para eliminar el servicio
+ - `kubectl describe service (tag dado al service.yaml) -n (nombre del espacio)`: para mostrar información de los servicios
+ - `kubectl get pod - n (nombre del espacio)`: muestra la información de un pod
+ - `kubectl logs -n (nombre del espacio) (nombre del pod) (nombre del servicio)`: muestra los logs del servicio
 
 # 5. Diagramas. 
 ## 5.1 Diagrama de casos de uso.
