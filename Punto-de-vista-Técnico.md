@@ -7,6 +7,8 @@
 ### - Resultados-Service
 ### - Ranking-Service.
 ## 1.4 Bases de Datos
+### - Modelos
+### - Web Scraping
 ## 1.3 Spring Security.
 ## 1.4 Testing.
 ## 1.5 Requisitos del sistema.
