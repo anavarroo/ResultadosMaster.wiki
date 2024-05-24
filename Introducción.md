@@ -2,7 +2,7 @@
 
 Este proyecto trata de una aplicación Android en la cual puedes consultar todos los torneos y resultados de partidos que se han disputado en toda la historia de la liga de A1Padel, además de un ranking (Hasta el Top50) tanto masculino como femenino. Ambas funcionalidades constan de datos actualizados semanalmente gracias a técnicas de Web Scraping Automatizadas.
 
-Entrando en una breve explicación mas técnica, el BackEnd esta realizado usando Spring Framework (Boot, Data, Security, Web, Cloud...). Por otro lado el FrontEnd se ha desarrollado con Android Studios y por ultimo todo el despliegue usando la plataforma de Microsoft Azure.
+Entrando en una breve explicación mas técnica, el BackEnd esta realizado usando Spring Framework (Boot, Data, Security, Web, Cloud...). Por otro lado el FrontEnd se ha desarrollado con Android Studios y por ultimo todo el despliegue usando la plataforma de Microsoft Azure. Para una explicacion mas extensa puedes ir a [Explicación Técnica]()
 
 
 # 2. Justificación.
