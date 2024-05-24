@@ -1,4 +1,3 @@
-
 # 1. Guía de instalación del entorno para un despliegue Local.
    
 ## - Configuración por defecto. 
