@@ -14,8 +14,9 @@
 - Docker Compose
 
 # 3. Automatización. 
-- Github Actions 
+## 3.1 Github Actions 
+## 3.2 Azure Functions
 
 # 4. Despliegue en Azure.
-- Recursos
-- Kubernetes
+## 4.1 Recursos
+## 4.2 Kubernetes
