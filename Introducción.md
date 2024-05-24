@@ -18,7 +18,7 @@ En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga
 
 **Los objetivos principales durante el desarrollo de mi proyecto han sido los siguientes:**
 
-- Plasmar totalmente mi idea en el proyecto. Poder personalizarlo a mi gusto.
+- Plasmar totalmente mi idea en el proyecto y al mismo tiempo poder personalizarlo a mi gusto.
 - Abarcar un rango de tecnologías amplio, para a la misma vez de irlo desarrollando ir aprendiendo. 
 - Llevar una organización y rutina diaria. Con esto he conseguido cumplir con mis plazos de una manera tranquila y holgada. 
  
