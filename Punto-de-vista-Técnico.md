@@ -79,6 +79,50 @@ En el archivo de configuración `application.properties`, se especifican las con
 Estas configuraciones definen el comportamiento y la funcionalidad del servidor de descubrimiento Eureka.
 
 ### - Register-Service.
+
+### **- Servicio de Ranking de Jugadores**
+- **Artefacto:** ranking-service
+- **Descripción:** Servicio para gestionar el ranking de jugadores, proporcionando endpoints para obtener todos los jugadores y filtrarlos por género.
+- **Dependencias:**
+  - Spring Boot Starter Web
+  - Spring Data JPA
+  - Spring Boot DevTools
+  - Project Lombok
+  - Spring Cloud Starter Netflix Eureka Client
+
+**Configuración de la base de datos en `application.properties`**
+
+En el archivo de configuración `application.properties`, se establece la conexión a la base de datos, ya sea desplegada en Azure o utilizando una imagen de Docker.
+
+**Controlador de Jugadores en `JugadorController`**
+
+El controlador `JugadorController` maneja las solicitudes HTTP relacionadas con los jugadores.
+- Proporciona endpoints para obtener todos los jugadores y filtrarlos por género.
+- Las respuestas se devuelven como ResponseEntity con la lista de jugadores o un código de error en caso de fallo.
+
+**Entidad Jugador en `Jugador`**
+
+La clase `Jugador` define la estructura de los jugadores en el sistema de ranking.
+- Contiene atributos como nombre, apellidos, número de ranking, puntos, URL de imagen y URL de bandera.
+
+**Repositorio JPA en `JugadorRepositoryI`**
+
+La interfaz `JugadorRepositoryI` extiende JpaRepository para realizar operaciones de base de datos relacionadas con la entidad Jugador.
+- Incluye un método personalizado para buscar jugadores por género.
+
+**Servicio de Jugadores en `JugadorService` y `JugadorServiceImpl`**
+
+`JugadorService` declara métodos para obtener todos los jugadores y filtrarlos por género.
+- `JugadorServiceImpl` implementa `JugadorService` y utiliza `JugadorRepositoryI` para interactuar con la base de datos y proporcionar la lógica de negocio.
+
+**Configuración del registro en el servidor Eureka**
+
+Se configura el registro en un servidor Eureka para el descubrimiento de servicios, estableciendo la URL del servidor Eureka en `eureka.client.serviceUrl.defaultZone`.
+
+Este servicio proporciona una API REST para gestionar jugadores en un sistema de ranking, facilitando operaciones como la obtención de todos los jugadores y el filtrado por género.
+
+
+
 ### - Resultados-Service
 ### - Ranking-Service.
 ## 1.4 Bases de Datos
