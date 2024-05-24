@@ -4,12 +4,12 @@
 ### - API Gateway.
 ### - Discovery-Server (Eureka).
 ### - Register-Service.
-### - Resultados-Service.
+### - Resultados-Service
 ### - Ranking-Service.
-
-## 1.2 Spring Security.
-## 1.3 Testing.
-## 1.4 Requisitos del sistema.
+## 1.4 Bases de Datos
+## 1.3 Spring Security.
+## 1.4 Testing.
+## 1.5 Requisitos del sistema.
 
 # 2. Dockerizacion.
 - Docker Compose
