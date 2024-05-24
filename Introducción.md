@@ -30,7 +30,20 @@ Mi motivación ha sido poder crear algo funcional hecho totalmente desde mi inge
 Para enfocarlo de una manera mas laboral, desde un principio he tenido la mentalidad que este proyecto me lo ha encargado un cliente final.
 
 # 5. Conclusión.
+
+Es la primera vez en vida que me enfrento a un proyecto de esta magnitud, al principio dudaba de que fuese capaz de llevar a cabo este trabajo, pero tras muchas horas de aprendizaje y trabajo duro, he podido reflejar en este proyecto todo lo que he aprendido durante mi etapa cursando estos estudios. 
+
+Aunque soy consciente de todas las posibles mejoras del proyecto y de todas las cosas que tengo que seguir mejorando y mejoraré con los años, estoy muy satisfecho con el resultado final del trabajo.
+
+
 # 6. Contribuciones, agradecimientos, referencias.
+
+En primer lugar, gracias a mis profesores. Gracias Joaquin, Jorge, Maria Fernanda, Ramon, Jose Carlos gracias infinitas por que habéis hecho que mis ganas por seguir aprendiendo sean cada día mayores. 
+
+Gracias también a todos los profesionales que dedican parte de su tiempo a documentar y ayudar a los demás subiendo a la red todos sus conocimientos. Esto facilita y ayuda a que todos podamos aprender también de una forma mas autodidacta.  
+
+Por ultimo y no menos importante, gracias a todos mis compañeros. Sin ellos, estos dos años aseguro que hubieran sido menos especiales de lo que lo han sido.
+
 # 7. Licencias.
 # 8. Contacto.
 
