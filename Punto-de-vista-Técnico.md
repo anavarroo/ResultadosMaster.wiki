@@ -246,7 +246,15 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 ## 3.2 Azure Functions.
 
 # 4. Despliegue en Azure.
+
 ## 4.1 Recursos.
+
+### - Creación de recursos
+
+1. **Servidor MySQL**
+2. **Maquina Virtual**
+3. **Cluster** (Si se va a utilizar Kubernetes para el despliegue)
+4. **Azure Functions**
 
 ### - Configuración de recursos
 
