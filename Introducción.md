@@ -31,18 +31,19 @@ Para enfocarlo de una manera mas laboral, desde un principio he tenido la mental
 
 # 5. Conclusión.
 
-Es la primera vez en vida que me enfrento a un proyecto de esta magnitud, al principio dudaba de que fuese capaz de llevar a cabo este trabajo, pero tras muchas horas de aprendizaje y trabajo duro, he podido reflejar en este proyecto todo lo que he aprendido durante mi etapa cursando estos estudios. 
+Era la primera vez en mi vida que me enfrentaba a un proyecto de esta magnitud. Desde un principio sabia que llevando una buena organización seria capaz de realizarlo y tras muchas horas de aprendizaje y trabajo duro he podido sacarlo adelante además de plasmar todo lo aprendido durante mi etapa cursando estos estudios. 
 
-Aunque soy consciente de todas las posibles mejoras del proyecto y de todas las cosas que tengo que seguir mejorando y mejoraré con los años, estoy muy satisfecho con el resultado final del trabajo.
+Soy consciente de todas las posibles mejoras del proyecto por lo que en el futuro lo seguiré mejorando. Con este proyecto me ha quedado claro que con disciplina, organización y esfuerzo todo lo que te propongas es posible. Como dicen muchos "Todo lo que puedas imaginar, lo puedes programar".
 
 
 # 6. Contribuciones, agradecimientos, referencias.
 
-En primer lugar, gracias a mis profesores. Gracias Joaquin, Jorge, Maria Fernanda, Ramon, Jose Carlos gracias infinitas por que habéis hecho que mis ganas por seguir aprendiendo sean cada día mayores. 
+En primer lugar, gracias a mis profesores. Gracias Joaquín, Jorge, María Fernanda, Ramon, José Carlos gracias infinitas por que habéis hecho que mis ganas por seguir aprendiendo sean cada día mayores. 
 
-Gracias también a todos los profesionales que dedican parte de su tiempo a documentar y ayudar a los demás subiendo a la red todos sus conocimientos. Esto facilita y ayuda a que todos podamos aprender también de una forma mas autodidacta.  
+Gracias a todos mis compañeros. Sin ellos, estos dos años aseguro que hubieran sido mucho menos especiales de lo que lo han sido.
 
-Por ultimo y no menos importante, gracias a todos mis compañeros. Sin ellos, estos dos años aseguro que hubieran sido menos especiales de lo que lo han sido.
+Por ultimo y no menos importante, gracias también a todos los profesionales que dedican parte de su tiempo a documentar y ayudar a los demás subiendo a la red todos sus conocimientos. Esto facilita y ayuda a que todos podamos aprender también de una forma mas autodidacta.  
+
 
 # 7. Licencias.
 # 8. Contacto.
