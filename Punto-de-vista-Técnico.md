@@ -1,3 +1,6 @@
+En esta pagina explico de una manera mas detallada todos los detalles técnicos del proyecto. 
+
+*** 
 # 1. Arquitectura
 
 ![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/5cb240a3-4aa8-41e6-93f7-89a484ad091b)
@@ -146,7 +149,6 @@ Para almacenar todo los datos que me proporciona el script de Scraping hecho con
 ![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/2decdad6-30c0-48aa-8299-cf71d1de9bac)
 
 
-
 ### - Web Scraping
 
 Para conseguir todos los datos necesarios para este proyecto, he creado un par de Scripts de Web Scraping con Python. Uno para la obtención de todos los resultados y partidos de esta liga y otro para el ranking 50 de ambos géneros. 
@@ -207,6 +209,8 @@ Para el correcto control de versiones en el desarrollo de este proyecto, he segu
 - **Maven:** Se requiere Apache Maven 3.9.6 o superior para la gestión de dependencias y la compilación del proyecto.
 - **MySQL:** Se necesita un servidor de base de datos MySQL para el almacenamiento de datos.
 
+
+*** 
 
 # 2. Automatización. 
 
@@ -279,6 +283,8 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 - **Registro de ejecución:** Después de que se complete la ejecución del workflow, puedes revisar el registro de ejecución para ver el resultado de cada paso y diagnosticar cualquier problema que pueda haber ocurrido.
 
 ## 2.3 Azure Functions.
+
+*** 
 
 # 3. Despliegue en Azure.
 
