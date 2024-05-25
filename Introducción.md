@@ -1,3 +1,12 @@
+Trabajo De Fin de Grado	
+
+**Desarrollo Aplicación Android de Consulta de Datos de A1 Padel haciendo uso de Spring Framework, Web Scraping, Docker, Azure, Kubernetes y Android Studio.**
+
+Autor: Alberto Navarro Vega
+Grado en Desarrollo de Aplicaciones Multiplataforma
+Mayo, 2024
+
+
 # 1. Descripción del proyecto. 
 
 Este proyecto trata de una aplicación Android en la cual puedes consultar todos los torneos y resultados de partidos que se han disputado en toda la historia de la liga de A1Padel, además de un ranking (Hasta el Top50) tanto masculino como femenino. Ambas funcionalidades constan de datos actualizados semanalmente gracias a técnicas de Web Scraping Automatizadas.
