@@ -20,6 +20,7 @@ Este proyecto trata de una aplicación Android en la cual puedes consultar todos
 
 Entrando en una breve explicación mas técnica, el BackEnd esta realizado usando Spring Framework (Boot, Data, Security, Web, Cloud...). Por otro lado el FrontEnd se ha desarrollado con Android Studios y por ultimo todo el despliegue usando la plataforma de Microsoft Azure. Para una explicacion mas extensa puedes ir a [Explicación Técnica](https://github.com/anavarroo/ResultadosMaster/wiki/Punto-de-vista-T%C3%A9cnico)
 
+***
 
 # 2. Justificación.
 
@@ -29,6 +30,7 @@ Pienso que un TFG debe tener una parte creativa pero también resolutiva. Con es
 
 En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga de pádel. Ocasionalmente me gusta consultar los resultados de torneos que por un motivo u otro no puedo llevar al día y estar informado sobre que pareja gana, pierde etc. El problema surge cuando yo quiero consultar estos datos, esta liga consta de una web en la cual en mi opinión, debes pasar muchos filtros para conseguir encontrar estos resultados. Con mi aplicación he pretendido tener algo simple, pero útil. Donde en pocos segundos, tengas disponibilidad total de estos datos.  
 
+***
 
 # 3. Objetivos.
 
@@ -38,6 +40,7 @@ En mi caso, soy un jugador habitual de este deporte y seguidor de esta gran liga
 - Abarcar un rango de tecnologías amplio, para a la misma vez de irlo desarrollando ir aprendiendo. 
 - Llevar una organización y rutina diaria. Con esto he conseguido cumplir con mis plazos de una manera tranquila y holgada. 
  
+***
 
 # 4. Motivación. 
 
@@ -45,12 +48,15 @@ Mi motivación ha sido poder crear algo funcional hecho totalmente desde mi inge
 
 Para enfocarlo de una manera mas laboral, desde un principio he tenido la mentalidad que este proyecto me lo ha encargado un cliente final. Esto ha hecho poder tomármelo de una manera mas seria y pienso que me ha ayudado notablemente.
 
+***
+
 # 5. Conclusión.
 
 Era la primera vez que me enfrentaba a un proyecto de esta magnitud. Desde un principio sabia que llevando una buena organización seria capaz de realizarlo y tras muchas horas de aprendizaje y trabajo duro he podido sacarlo adelante además de plasmar todo lo aprendido durante mi etapa cursando estos estudios. 
 
 Soy consciente de todas las posibles mejoras del proyecto por lo que en el futuro lo seguiré mejorando. Con este proyecto me ha quedado claro que con disciplina, organización y esfuerzo todo lo que te propongas es posible. Como dicen muchos "Todo lo que puedas imaginar, lo puedes programar".
 
+*** 
 
 # 6. Contribuciones, agradecimientos, referencias.
 
@@ -60,8 +66,12 @@ Gracias a todos mis compañeros. Sin ellos, estos dos años aseguro que hubieran
 
 Por ultimo y no menos importante, gracias también a todos los profesionales que dedican parte de su tiempo a documentar y ayudar a los demás subiendo a la red todos sus conocimientos. Esto facilita y ayuda a que todos podamos aprender también de una forma mas autodidacta.  
 
+***
 
 # 7. Licencias.
+
+*** 
+
 # 8. Contacto.
 
 Para un contacto conmigo no dudes en escribirme en cualquiera de las siguientes plataformas: 
