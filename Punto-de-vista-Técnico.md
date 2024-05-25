@@ -289,9 +289,3 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
  - `kubectl get pod - n (nombre del espacio)`: muestra la información de un pod
  - `kubectl logs -n (nombre del espacio) (nombre del pod) (nombre del servicio)`: muestra los logs del servicio
 
-# 4. Diagramas. 
-## 4.1 Diagrama de casos de uso.
-## 4.2 Diagrama de clases.
-## 4.3 Diagrama Entidad-Relación.
-## 4.4 Diagrama de Componentes.
-## 4.5 Casos de prueba.
