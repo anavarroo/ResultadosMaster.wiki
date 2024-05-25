@@ -127,7 +127,37 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
 
 ## 1.2 Bases de Datos
 ### - Modelos
+
+Para almacenar todo los datos que me proporciona el script de Scraping hecho con Python, he creado 3 bases de datos MySQL las cuales son: 
+
+- ResultadosMaster: En esta BBDD almaceno todos los torneos que se han jugado en esta liga de pádel y también todos los partidos de estos torneos. Consta de 2 tablas que son: 
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/a5ddbd6c-acbd-4834-86f0-e6e8ad2a15c8)
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/3b9289f3-595a-4f87-bf99-6e3f2eb3e94e)
+
+- Top50Players BBDD: En esta BBDD almaceno el top 50 de jugadores de ambos géneros con más puntuación de esta liga. Esta BBDD consta de 1 sola tabla: 
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/0bcc1e36-b430-4b56-bea7-453e5b12d5a4)
+
+
+- Usuarios BBDD: Como su nombre indica, en esta BBDD almaceno todos los usuarios de la aplicación. Consta de 1 sola tabla: 
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/2decdad6-30c0-48aa-8299-cf71d1de9bac)
+
+
+
 ### - Web Scraping
+
+Para conseguir todos los datos necesarios para este proyecto, he creado un par de Scripts de Web Scraping con Python. Uno para la obtención de todos los resultados y partidos de esta liga y otro para el ranking 50 de ambos géneros. 
+
+Aquí hay una breve explicación de estos Scripts: 
+
+Ambos scripts son herramientas de extracción y procesamiento de datos que utilizan diferentes técnicas para obtener información específica de sitios web y almacenarla en una base de datos MySQL. Aunque tienen objetivos diferentes, comparten el uso de bibliotecas como mysql.connector para interactuar con la base de datos, BeautifulSoup para analizar el HTML de las páginas web y requests para realizar solicitudes HTTP.
+
+El primer script se enfoca en la extracción de datos de torneos de pádel desde un sitio web específico. Utiliza la biblioteca BeautifulSoup para analizar el HTML de la página pagina web de A1 Padel, extraer información como la ubicación, el tipo de torneo y los datos de los partidos, y luego insertar estos datos en mi base de datos MySQL utilizando mysql.connector. También utiliza la biblioteca requests para realizar solicitudes HTTP a las páginas web de los torneos.
+
+Por otro lado, el segundo script se centra en extraer datos de clasificaciones de jugadores de pádel de la página web de A1 Padel y almacenarlos en una base de datos MySQL. Utiliza la biblioteca Selenium para interactuar con la página web y obtener datos dinámicos que no están presentes en el HTML estático. Luego, utiliza BeautifulSoup para analizar el HTML de las páginas web de las clasificaciones, extraer información como el nombre del jugador, su ranking y puntos, así como las URLs de las imágenes del jugador y la bandera de su país. Finalmente, utilizo mysql.connector para insertar estos datos en la base de datos MySQL.
 
 
 ## 1.3 Spring Security.
