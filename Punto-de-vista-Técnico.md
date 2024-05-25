@@ -127,6 +127,52 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
 
 ### - Register-Service.
 ### - Resultados-Service
+- **Artefacto**: resultados-service
+- **Descripción**: Proporciona una API para gestionar información sobre partidos y torneos.
+- **Dependencias**:
+  - Spring Boot Starter Data JPA
+  - Spring Boot Starter Web
+  - Spring Boot DevTools
+  - MySQL Connector/J
+  - Project Lombok
+  - Spring Boot Starter Test
+  - Spring Cloud Starter Netflix Eureka Client
+  - JUnit Jupiter Engine
+  - Mockito Core
+
+**Entidades JPA para Partidos y Torneos**
+
+**Partido.java:**Define la entidad JPA para representar los datos de un partido.
+Anotada con @Entity y @Table para mapearla a una tabla en la base de datos.
+Incluye campos como ronda, fecha_hora, pareja_1, pareja_2, y resultado.
+
+**Torneo.java:**Define la entidad JPA para representar los datos de un torneo.
+
+Anotada con @Entity y @Table para mapearla a una tabla en la base de datos.
+Incluye campos como ciudad, tipo, y fechatorneo.
+
+**Repositorios JPA para Partidos y Torneos**
+
+**PartidoRepositoryI.java:** Interfaz que define métodos para acceder a los datos de los partidos en la base de datos. Extiende JpaRepository y proporciona métodos como findAll() y findByTorneoId().
+
+**TorneoRepositoryI.java:** Interfaz que define métodos para acceder a los datos de los torneos en la base de datos.Extiende JpaRepository.
+
+**Servicios para Partidos y Torneos**
+
+**PartidoService.java:** Define métodos para la lógica de negocio relacionada con los partidos.
+- Métodos como gettAllPartidos() y getPartidosByTorneo(Long torneoId).
+**TorneoService.java:** Define métodos para la lógica de negocio relacionada con los torneos.
+- Métodos como getAllTorneos() y getTorneosByYear(int year).
+
+**Implementaciones de Servicios**
+
+**PartidoServiceImp.java:** Implementación de PartidoService que maneja la lógica de negocio para los partidos.
+
+Utiliza el repositorio PartidoRepositoryI para acceder y manipular los datos.
+TorneoServiceImp.java: Implementación de TorneoService que maneja la lógica de negocio para los torneos.
+
+Utiliza el repositorio TorneoRepositoryI para acceder y manipular los datos.
+Este conjunto de archivos forma un sistema Java/Spring Boot que ofrece una API para administrar información sobre partidos y torneos, utilizando una base de datos relacional a través de JPA y Spring Data.
 
 ## 1.2 Bases de Datos
 ### - Modelos
