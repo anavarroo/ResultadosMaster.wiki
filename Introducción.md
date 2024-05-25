@@ -1,5 +1,6 @@
 <div align="center">
-![LOGO-NUEVO-FOP-2023](https://github.com/anavarroo/ResultadosMaster/assets/117681310/a50ab39b-ccdb-4272-874a-62f56cca7f68)
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/b5c592db-32f9-45c9-a201-14937e3c7737)
 
 **Trabajo De Fin de Grado**
 
