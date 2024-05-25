@@ -176,8 +176,9 @@ Para tener un código que cubra todos los casos de uso posibles, desarrollamos t
 - **MySQL:** Se necesita un servidor de base de datos MySQL para el almacenamiento de datos.
 
 
-# 2. Dockerizacion.
+# 2. Automatización. 
 
+## 2.1 Dockerizacion.
 **- Docker Compose**
 [Ver archivo docker-compose.yml](https://github.com/anavarroo/ResultadosMaster/blob/main/docker-compose.yml)
 - `version`: '3.3'. Este indica la versión de Docker Compose que se utilizará para interpretar el archivo. En este caso, se está utilizando la versión 3.3 de Docker Compose.
@@ -213,8 +214,7 @@ Para tener un código que cubra todos los casos de uso posibles, desarrollamos t
 5. Errores de Compilación:
    - Si encuentras errores de compilación al construir las imágenes Docker, verifica que todas las dependencias estén correctamente configuradas y que el código esté actualizado. Ejecuta mvn clean install para asegurarte de que todas las dependencias se resuelvan correctamente.
 
-# 3. Automatización. 
-## 3.1 Github Actions. 
+## 2.2 Github Actions. 
 ### - Creación del workflow. 
 [Mi workflow](https://github.com/anavarroo/ResultadosMaster/blob/main/.github/workflows/main.yml)
 
@@ -246,11 +246,11 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 
 - **Registro de ejecución:** Después de que se complete la ejecución del workflow, puedes revisar el registro de ejecución para ver el resultado de cada paso y diagnosticar cualquier problema que pueda haber ocurrido.
 
-## 3.2 Azure Functions.
+## 2.3 Azure Functions.
 
-# 4. Despliegue en Azure.
+# 3. Despliegue en Azure.
 
-## 4.1 Recursos.
+## 3.1 Recursos.
 
 ### - Creación de recursos
 
@@ -266,7 +266,7 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
  - **Cluster:** Pulsa `Conectar` y sigue los pasos que pone en el menú que se desplegará con los comandos necesarios.
 - **Azure Functions:** 
 
-## 4.2 Kubernetes.
+## 3.2 Kubernetes.
 
 1. Creo una carpeta `manifest` en la raíz del proyecto dentro de la maquina virtual.
 2. Dentro de ella creo dos archivos:
@@ -287,9 +287,9 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
  - `kubectl get pod - n (nombre del espacio)`: muestra la información de un pod
  - `kubectl logs -n (nombre del espacio) (nombre del pod) (nombre del servicio)`: muestra los logs del servicio
 
-# 5. Diagramas. 
-## 5.1 Diagrama de casos de uso.
-## 5.2 Diagrama de clases.
-## 5.3 Diagrama Entidad-Relación.
-## 5.4 Diagrama de Componentes.
-## 5.5 Casos de prueba.
+# 4. Diagramas. 
+## 4.1 Diagrama de casos de uso.
+## 4.2 Diagrama de clases.
+## 4.3 Diagrama Entidad-Relación.
+## 4.4 Diagrama de Componentes.
+## 4.5 Casos de prueba.
