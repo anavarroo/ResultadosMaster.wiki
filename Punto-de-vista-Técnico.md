@@ -169,6 +169,8 @@ Para tener un código que cubra todos los casos de uso posibles, desarrollamos t
 
 ## 1.5 GitFlow.
 
+Para el correcto control de versiones en el desarrollo de este proyecto, he seguido el modelo de creación de ramas GitFlow. Creando mi rama de desarrollo (feature-alberto), rama Develop, rama Release y por ultimo rama Main.
+
 ## 1.6 Requisitos del sistema.
 
 - **Java:** Se requiere Java 17 o superior.
