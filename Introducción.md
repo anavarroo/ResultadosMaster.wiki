@@ -1,5 +1,3 @@
-FOTO DEL LOGO DEL VEDRUNA/LIGA DE PADEL INFO MIA ETC
-
 # 1. Descripción del proyecto. 
 
 Este proyecto trata de una aplicación Android en la cual puedes consultar todos los torneos y resultados de partidos que se han disputado en toda la historia de la liga de A1Padel, además de un ranking (Hasta el Top50) tanto masculino como femenino. Ambas funcionalidades constan de datos actualizados semanalmente gracias a técnicas de Web Scraping Automatizadas.
