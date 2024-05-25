@@ -1,3 +1,5 @@
+<div align="center">
+
 **Trabajo De Fin de Grado**
 
 **Desarrollo Aplicación Android de Consulta de Datos de A1 Padel haciendo uso de Spring Framework, Web Scraping, Docker, Azure, Kubernetes y Android Studio.**
@@ -5,6 +7,8 @@
 Autor: Alberto Navarro Vega
 Grado en Desarrollo de Aplicaciones Multiplataforma
 Mayo, 2024
+
+</div>
 
 ***
 
