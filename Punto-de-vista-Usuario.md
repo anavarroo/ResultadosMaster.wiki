@@ -1,4 +1,4 @@
-# 1. Guía de instalación del entorno para un despliegue Local.
+# 1. Guía de instalación para un despliegue Local.
    
 ## 1.1 Configuración por defecto. 
 
