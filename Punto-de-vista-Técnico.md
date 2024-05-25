@@ -1,5 +1,4 @@
-
-FOTO GRAFICA DE COMO FUNCIONA FIGMA
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/5cb240a3-4aa8-41e6-93f7-89a484ad091b)
 
 # 1. Arquitectura
 
