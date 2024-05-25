@@ -35,5 +35,5 @@ Para consultar los resultados de cualquier torneo que haya realizado esta liga, 
 
 Este ranking esta actualizado al Top 50 tanto masculino como femenino de la liga de A1 Padel.
 
-Para consultarlo, el usuario deberá acceder a el clicando en la opción Ranking del menú. Una vez ahí, por defecto aparecerán las cartas de los jugadores con información como Nombre y Apellidos, Nacionalidad, Ranking y numero de Puntos.
+Para consultarlo, el usuario deberá acceder a el clicando en la opción Ranking del menú superior. Una vez ahí, por defecto aparecerán el ranking de los jugadores masculinos con información como Nombre y Apellidos, Nacionalidad, Ranking y numero de Puntos. Si desea consultar el ranking femenino solo tendrá que seleccionarlo en el menú desplegable.
 
