@@ -214,6 +214,8 @@ Para el correcto control de versiones en el desarrollo de este proyecto, he segu
 
 # 2. Automatización. 
 
+Para facilitar el desarrollo, el testeo y la implementación continua de nuevas funcionalidades he hecho uso de Docker, GitHub Actions y Azure Functions. Todas estas herramientas las explico en los próximos apartados.
+
 ## 2.1 Dockerizacion.
 **- Docker Compose**
 [Ver archivo docker-compose.yml](https://github.com/anavarroo/ResultadosMaster/blob/main/docker-compose.yml)
