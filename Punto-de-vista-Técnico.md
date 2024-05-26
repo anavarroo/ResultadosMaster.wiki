@@ -84,7 +84,7 @@ En el archivo de configuración `application.properties`, se especifican las con
 
 Estas configuraciones definen el comportamiento y la funcionalidad del servidor de descubrimiento Eureka.
 
-### **- Servicio de Ranking de Jugadores**
+### **- Ranking-Service**
 - **Artefacto:** ranking-service
 - **Descripción:** Servicio para gestionar el ranking de jugadores, proporcionando endpoints para obtener todos los jugadores y filtrarlos por género.
 - **Dependencias:**
@@ -125,7 +125,102 @@ Se configura el registro en un servidor Eureka para el descubrimiento de servici
 
 Este servicio proporciona una API REST para gestionar jugadores en un sistema de ranking, facilitando operaciones como la obtención de todos los jugadores y el filtrado por género.
 
-### - Register-Service.
+### - **Register-Service.**
+- **Artefacto:** register-service
+- **Descripción:** Microservicio de registro y login.
+- **Dependencias:**
+  - Spring Boot Starter Data JPA
+  - Spring Boot Starter Security
+  - Spring Boot Starter Validation
+  - Spring Boot Starter Web
+  - Spring Boot DevTools
+  - MySQL Connector J
+  - Project Lombok
+  - Spring Boot Starter Test
+  - Spring Security Test
+  - Spring Cloud Starter Netflix Eureka Client
+  - jjwt-api
+  - jjwt-impl
+  - jjwt-jackson
+  - dev.samstevens.totp
+  - jacoco-maven-plugin
+
+**Modelos de Persistencia**
+
+**User**
+- **Propósito**: Representa los datos de un usuario en el sistema.
+- **Atributos**:
+  - `id`: Identificador único del usuario.
+  - `nombre`, `apellidos`, `edad`: Detalles personales del usuario.
+  - `correo`: Correo electrónico del usuario (único).
+  - `direccion`, `telefono`: Datos de contacto del usuario.
+  - `contrasena`: Contraseña del usuario.
+  - `estado`: Estado de aprobación del registro.
+  - `role`: Rol del usuario.
+  - `mfaEnabled`: Indica si la autenticación de doble factor está habilitada.
+  - `secret`: Clave secreta para la autenticación de doble factor.
+  - `createDate`, `editionDate`: Fechas de creación y edición del usuario.
+
+**UserDtoRegister**
+- **Propósito**: DTO para registrar nuevos usuarios.
+- **Atributos**:
+  - `nombre`, `apellidos`, `correo`: Detalles personales y correo electrónico del usuario.
+  - `mfaEnabled`, `secret`: Configuración de autenticación de doble factor.
+
+**UserDto**
+- **Propósito**: DTO para representar los datos del usuario.
+- **Atributos**: Similar a UserDtoRegister, incluyendo detalles personales, contacto, configuración de doble factor, y secreto.
+
+
+**Manejo de Excepciones**
+
+**CustomExceptionHandler**
+- **Propósito**: Maneja las excepciones personalizadas lanzadas en la aplicación.
+- **Excepciones Manejadas**:
+  - `UsernameNotFoundException`: Maneja la excepción cuando no se encuentra un usuario.
+  - `UsuarioNoHabilitadoExeption`: Maneja la excepción cuando un usuario no está habilitado.
+
+**Configuración y Cliente HTTP**
+
+**AppConfig**
+- **Propósito**: Configura beans necesarios para la aplicación.
+- **Beans**:
+  - `restTemplate`: Configura un bean RestTemplate para realizar solicitudes HTTP.
+
+**Clase `AuthResponse`**
+- **Objetivo**: Representa una respuesta de autenticación.
+- **Atributos**:
+  - `token`: El token de autenticación generado.
+
+**Clase `LoginRequest`**
+- **Objetivo**: Representa una solicitud de inicio de sesión.
+- **Atributos**:
+  - `correo`: El nombre de usuario o correo electrónico proporcionado en la solicitud de inicio de sesión.
+  - `contrasena`: La contraseña proporcionada en la solicitud de inicio de sesión.
+
+**Clase `RegisterRequest`**
+- **Objetivo**: Representa una solicitud de registro enviada por el usuario.
+- **Atributos**:
+  - `nombre`: El nombre proporcionado en la solicitud de registro.
+  - `apellidos`: Los apellidos proporcionados en la solicitud de registro.
+  - `correo`: El correo electrónico proporcionado en la solicitud de registro.
+  - `contrasena`: La contraseña proporcionada en la solicitud de registro.
+
+**Clase `JWTAuthenticationFilter**`
+- **Objetivo**: Filtro para autenticación basada en JWT. Extrae el token del encabezado de autorización, valida el token y establece la autenticación en el contexto de seguridad.
+
+**Clase `AuthServiceImpl`**
+- **Objetivo**: Implementación del servicio de autenticación.
+
+**Clase `JWTServiceImpl`**
+- **Objetivo**: Implementación del servicio para la gestión de tokens JWT.
+
+**Clase `AuthController`**
+- **Objetivo**: Controlador para la gestión de autenticación.
+
+
+
+
 ### - Resultados-Service
 - **Artefacto**: resultados-service
 - **Descripción**: Proporciona una API para gestionar información sobre partidos y torneos.
