@@ -219,8 +219,6 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
 - **Objetivo**: Controlador para la gestión de autenticación.
 
 
-
-
 ### - Resultados-Service
 - **Artefacto**: resultados-service
 - **Descripción**: Proporciona una API para gestionar información sobre partidos y torneos.
@@ -394,6 +392,9 @@ Para facilitar el desarrollo, el testeo y la implementación continua de nuevas 
    - Si encuentras errores de compilación al construir las imágenes Docker, verifica que todas las dependencias estén correctamente configuradas y que el código esté actualizado. Ejecuta mvn clean install para asegurarte de que todas las dependencias se resuelvan correctamente.
 
 ## 2.2 Github Actions. 
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/a595858a-2878-4f4b-add7-63c6f37fcb5a)
+
 ### - Creación del workflow. 
 [Mi workflow](https://github.com/anavarroo/ResultadosMaster/blob/main/.github/workflows/main.yml)
 
