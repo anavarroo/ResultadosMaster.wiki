@@ -428,6 +428,9 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 
 ## 2.3 Azure Functions.
 
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/f203c82b-37b3-4701-86b3-1253816db5b4)
+
+
 *** 
 
 # 3. Despliegue en Azure.
