@@ -393,7 +393,7 @@ Para facilitar el desarrollo, el testeo y la implementación continua de nuevas 
 
 ## 2.2 Github Actions. 
 
-![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/a595858a-2878-4f4b-add7-63c6f37fcb5a)
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/f259671b-94ec-4056-a3d9-e54cf05ac33a)
 
 ### - Creación del workflow. 
 [Mi workflow](https://github.com/anavarroo/ResultadosMaster/blob/main/.github/workflows/main.yml)
