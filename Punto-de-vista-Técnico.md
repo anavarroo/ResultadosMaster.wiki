@@ -206,7 +206,7 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
   - `correo`: El correo electrónico proporcionado en la solicitud de registro.
   - `contrasena`: La contraseña proporcionada en la solicitud de registro.
 
-**Clase `JWTAuthenticationFilter**`
+**Clase** `JWTAuthenticationFilter`
 - **Objetivo**: Filtro para autenticación basada en JWT. Extrae el token del encabezado de autorización, valida el token y establece la autenticación en el contexto de seguridad.
 
 **Clase `AuthServiceImpl`**
@@ -235,11 +235,11 @@ Este servicio proporciona una API REST para gestionar jugadores en un sistema de
 
 **Entidades JPA para Partidos y Torneos**
 
-**Partido.java:**Define la entidad JPA para representar los datos de un partido.
+**Partido.java**:Define la entidad JPA para representar los datos de un partido.
 Anotada con @Entity y @Table para mapearla a una tabla en la base de datos.
 Incluye campos como ronda, fecha_hora, pareja_1, pareja_2, y resultado.
 
-**Torneo.java:**Define la entidad JPA para representar los datos de un torneo.
+**Torneo.java**:Define la entidad JPA para representar los datos de un torneo.
 
 Anotada con @Entity y @Table para mapearla a una tabla en la base de datos.
 Incluye campos como ciudad, tipo, y fechatorneo.
@@ -336,9 +336,13 @@ Para asegurar la seguridad de la aplicación, implementamos Spring Security con 
 
 ## 1.4 Testing.
 
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/50a60591-6c98-4768-80ca-b3550e4e1584)
+
 Para tener un código que cubra todos los casos de uso posibles, desarrollamos test unitarios con las librerías que nos proporciona JUNIT. Creamos test en los servicios funcionales, como son principalmente Ranking-Service, Register-Service y Resultados-Service. 
 
 ## 1.5 GitFlow.
+
+![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/65b562d8-59f5-40b1-a637-c908b4db59f3)
 
 Para el correcto control de versiones en el desarrollo de este proyecto, he seguido el modelo de creación de ramas GitFlow. Creando mi rama de desarrollo (feature-alberto), rama Develop, rama Release y por ultimo rama Main.
 
