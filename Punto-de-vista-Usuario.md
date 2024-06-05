@@ -88,7 +88,7 @@ Parámetro de ruta: {torneoId} - El ID del torneo cuyos partidos se quieren obte
 *Añadir el token que genera el login en apartado Authorization>Baerer Token
 
 
-**Consultar Torneos: **
+**Consultar Torneos:**
 
 **Obtener todos los torneos:**
 
