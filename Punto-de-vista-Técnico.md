@@ -430,6 +430,13 @@ El archivo de workflow en GitHub Actions (normalmente con extensión `.yml`) es 
 
 ![image](https://github.com/anavarroo/ResultadosMaster/assets/117681310/f203c82b-37b3-4701-86b3-1253816db5b4)
 
+Azure Functions es un servicio de computación sin servidor que te permite ejecutar pequeños fragmentos de código (funciones) en la nube sin tener que gestionar la infraestructura subyacente. Las funciones se pueden desencadenar por eventos como solicitudes HTTP, mensajes en colas, cambios en bases de datos, y más.
+
+Dentro de este servicio, hay diferentes tipos de funciones. Para mi proyecto, he hecho uso de dos HTTP Trigger. Esta función es un tipo de desencadenador que permite que una función se ejecute en respuesta a una solicitud HTTP. Esto es útil cuando deseas que tu función actúe como un endpoint web o en mi caso, scrapear los datos de una URL cada cierto tiempo.
+
+Mi función se ejecuta todos los lunes a las 15:00 ya que ese día a esa hora, las finales del torneo anterior ya se habrán realizado y estarán los datos disponibles en la web oficial de A1Padel. 
+
+
 
 *** 
 
